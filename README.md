@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `308`** 
+**Total Count: `312`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -82,6 +82,7 @@ A curated collection of the browsers named starting from B.
 | [Borneo Browser](https://github.com/Malcer/Borneo) | QtWebEngine | Windows, macOS, Linux | Minimalist web browser **[Discontinued]** |
 | [Brave Browser](https://brave.com) / [Origin](https://brave.com/origin/) | Blink, V8, (WebKit on iOS) | Windows, macOS, Linux | Fast, private and secure |
 | [BriskBard](https://www.briskbard.com/index.php?lang=en) | Trident | Windows | Free web browser for windows |
+| [Brow6el](https://www.brow6el.dev/) | Chromium | Linux | Terminal Web Browser with Sixel Support |
 | [BrowserBox](https://github.com/BrowserBox/BrowserBox) | Chromium | Web | Browse the whole web from a web page. Remote browser isolation. |
 | [BrowserJet](https://browserjet.com/) | Chromium | Windows, macOS | Multiple sessions with built-in multiple IPs |
 | [Browsh](https://www.brow.sh/) | Gecko | Linux, macOS, Windows | Fully-modern text-based browser |
@@ -338,6 +339,7 @@ A curated collection of browsers named starting from N.
 | [Nook Browser](https://browsewithnook.com) | WebKit | macOS | The memory of web browsing being quick and easy lives with us all. |
 | [Norton Private Browser](https://us.norton.com/products/norton-private-browser) | Chromium | Windows, macOS | A free, more private browser that provides protection for your digital life. |
 | [nOS](https://nos.io/) | Electron | Windows, macOS | Access the crypto-powered web |
+| [Nyala](https://nyala.wimpys.world/) | Chromium | Windows, Linux, macOS | The fastest, highest-fidelity browser in your terminal |
 | [Nyxt browser](https://nyxt.atlas.engineer/) | WebKit, QtWebEngine | Windows, macOS, Linux | Keyboard-driven web browser |
 
 ---
