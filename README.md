@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `307`** 
+**Total Count: `308`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -428,6 +428,7 @@ A curated collection of browsers named starting from S.
 | [Seznam.cz](https://www.seznam.cz/prohlizec) | Blink | Windows, macOS | Web browser by czech search engine |
 | [SharpBrowser](https://github.com/sharpbrowser/SharpBrowser) | CefSharp | Windows | Full featured web-browser in C# |
 | [Shift](https://tryshift.com/) | Electron | Windows, macOS | Desktop app for streamlining workflows |
+| [Shurupov](https://shurupbrowser.github.io/) | Chromium | Windows | Browser with built-in bypass for blocked sites (YouTube, Discord), uBlock Origin and 51 themes |
 | [Sidekick Browser](https://www.meetsidekick.com/) | Blink | Windows, macOS, Linux | Privacy browser for focus and time-saving **[Discontinued]** |
 | [Sielo Browser](https://sielo.app/en/index.html) | Blink | Windows, macOS, Linux | Traditional web browser with tab spaces functionality. **[Archived]** |
 | [Sigma AI Browser](https://www.sigmabrowser.com/) | WebKit | macOS | AI-First Agentic Browser that works for you. |
