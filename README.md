@@ -120,6 +120,7 @@ A collection of browsers named starting from C.
 | [Companion](https://github.com/brunurd/companion) | Electron | Windows, macOS, Linux | A friendly mini browser to pin on top of any other desktop app and keep doing your things while enjoying a live stream or a youtube video. |
 | [Coowon](https://coowon.com/) | Chromium | Windows | Google Chrome based browser |
 | [Core Browser](https://www.corebrowser.com/) | Chromium | Windows, macOS | Web browser from the future |
+| [Cra](https://crabrowser.app/) | Chromium | macOS | Free, open-source Arc replacement with spaces, pinned tabs and Arc import |
 | [Cromite](https://github.com/uazo/cromite) | Chromium | Windows, Linux, macOS | Bromite fork with ad blocking |
 | [Cruz](https://apps.apple.com/us/app/cruz/id402357089?mt=12) | WebKit | macOS | Web browser for Mac OS X |
 | [CryptoTab Browser](https://cryptobrowser.site/en/) | Chromium | Windows, macOS | Browser with mining features |
