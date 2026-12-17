@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `307`** 
+**Total Count: `308`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -142,6 +142,7 @@ A curated collection of browsers named starting from D.
 | [Dia](https://www.diabrowser.com/) | Chromium | Windows, macOS, Linux | AI won't exist as an app. Or a button. We believe it'll be an entirely new environment — built on top of a web browser. **[Coming Soon]** |
 | [Dillo Browser](https://dillo-browser.github.io/) | Proprietary | Linux, BSD, OS X, FreeDOS | Multi-platform graphical web browser |
 | [Dissenter Browser](https://github.com/gab-ai-inc/defiant-browser) | Chromium | Windows, macOS, Linux | Blocks Big Tech ads and trackers |
+| [Donut Browser](https://donutbrowser.com/) | Chromium | Windows, macOS, Linux | Anti-detect browser that gives each profile its own fingerprint, cookies and proxy |
 | [Dooble Browser](https://textbrowser.github.io/dooble/) | Dooble | FreeBSD, Linux, macOS, Windows | Free and open-source web browser |
 | [Dot Browser](https://www.dothq.org/en-US) | Gecko | Windows, macOS, Linux | Next-generation web browser **[Coming Soon]** |
 | [DuckDuckGo Browser](https://duckduckgo.com/windows) | WebKit, EdgeWebView2 | Windows, macOS | Free browsing app with privacy protection |
