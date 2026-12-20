@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `312`** 
+**Total Count: `313`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -108,6 +108,7 @@ A collection of browsers named starting from C.
 | [ChatGPT Atlas](https://chatgpt.com/atlas/) | Chromium | macOS | An AI-powered web browser by ChatGPT. |
 | [Chawan](https://sr.ht/~bptato/chawan/) | Custom | Linux, BSD | A web browser for your terminal |
 | [Chedot](http://lp.chedot.com/) | Chromium | Windows | Built for speed, simplicity, and security |
+| [Chile](https://GitHub.com/gameking1407/chile) | Chromium | Windows | Includes an adblocker as well as custom themes. |
 | [Chromium](https://www.chromium.org/getting-involved/download-chromium/) | V8, Blink | Windows, Linux, macOS, BSD | Open-source browser project |
 | [Chromium-Gost](https://github.com/deemru/Chromium-Gost) | V8, Blink | Windows, Linux, macOS | Open-source with GOST algorithm support |
 | [Citrio Browser](http://citrio.com/) | Chromium | Windows, macOS | Fast, polished browser *(considered as malware)* |
