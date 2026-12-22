@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `313`** 
+**Total Count: `315`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -105,6 +105,7 @@ A collection of browsers named starting from C.
 | [Catsxp Browser](https://www.catsxp.com/) | Chromium | Windows | Chrome kernel enhanced browser |
 | [CCleaner Browser](https://www.ccleaner.com/ccleaner/browser) | Chromium | Windows | The fast, private and secure browser |
 | [CentBrowser](https://www.centbrowser.com/) | Chromium | Windows | Enhanced Chromium-based |
+| [Ceprkac](https://github.com/Gorstaks/Ceprkac) | Edge WebView2 | Windows | Tabbed WinForms browser with built-in ad blocking |
 | [ChatGPT Atlas](https://chatgpt.com/atlas/) | Chromium | macOS | An AI-powered web browser by ChatGPT. |
 | [Chawan](https://sr.ht/~bptato/chawan/) | Custom | Linux, BSD | A web browser for your terminal |
 | [Chedot](http://lp.chedot.com/) | Chromium | Windows | Built for speed, simplicity, and security |
@@ -198,6 +199,7 @@ A curated collection of browsers named starting from G.
 | Browser Name | Engine | Operating System | Description |
 |--------------|--------|-------------------|-------------|
 | <a id="G"></a> [Gener8 Browser](https://gener8ads.com/products/browser) | Chromium | Windows | Earn from your browsing |
+| [GBrowser](https://github.com/Gorstaks/GBrowser) | Qt WebEngine (Chromium) | Windows | Python and PyQt6 browser with nested bookmark folders |
 | [Genspark AI Browser](https://www.genspark.ai/browser) | Chromium | Windows, macOS | Lightning Fast, On-Device Free AI, Ad-Blocking, Full Agentic, Autopilot Mode, MCP Store, and Super Agent That Does Everything for You! |
 | [Ghost Browser](https://ghostbrowser.com/) | Chromium | Windows, macOS | Designed to boost productivity |
 | [Ghostery Browser](https://www.ghostery.com/ghostery-private-browser) | Gecko | Windows, macOS, Linux | Blocks ads, trackers & other pop-ups **[Discontinued]** |
