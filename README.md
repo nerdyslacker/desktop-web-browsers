@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `315`** 
+**Total Count: `316`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -285,6 +285,7 @@ A curated collection of browsers named starting from L.
 | [LibreWolf](https://librewolf.net/) | Gecko | Windows, macOS, Linux | Custom version of Firefox |
 | [Light Browser](https://github.com/raphipod/LightBrowser-2020) | CefSharp | Windows | One-Tab-Browsing for low memory usage **[Archived]** |
 | [Links](http://links.twibright.com/) | Custom | Windows, macOS, OS/2, Unix-like, OpenVMS, DOS | Free software text and graphical web browser |
+| [Lino](https://thelino.org/) | WebKit | macOS | Native WebKit browser with isolated Spaces, each with its own proxy and fingerprint |
 | [Liri Browser](https://github.com/lirios/browser) | QtWebEngine | Linux | Cross-platform Material design web browser |
 | [LoboEvolution](https://github.com/LoboEvolution/LoboEvolution) | Custom | Windows, macOS, Linux | Extensible all-Java web browser |
 | [Local Browser](https://chhekur.github.io/local-browser/) | Electron | Windows | Share your localhost in a unique way |
