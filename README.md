@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `316`** 
+**Total Count: `317`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -511,7 +511,8 @@ A curated collection of browsers named starting from V.
 
 | Browser Name | Engine | Operating System | Description |
 |--------------|--------|-------------------|-------------|
-| <a id="V"></a> [Verso](https://github.com/versotile-org/verso) | Servo | Linux, macOS, Windows | A web browser that plays old world blues to build new world hope. |
+| <a id="V"></a> [Vane](https://vane.so/) | WebKit | macOS | Open-source Swift browser with sidebar tabs, Spaces, Split View, and Arc import |
+| [Verso](https://github.com/versotile-org/verso) | Servo | Linux, macOS, Windows | A web browser that plays old world blues to build new world hope. |
 | [Viasat Browser](https://browser.viasat.com/) | Blink | Windows, Linux, macOS | A smarter way to browse the Internet. |
 | [Vieb](https://vieb.dev/) | Electron | Linux, macOS, Windows | Vim Inspired Electron Browser. |
 | [Vimb](https://fanglingsu.github.io/vimb/) | WebKit | Linux | Fast, lightweight, vim-like web browser with modal interface and keyboard-driven navigation. |
