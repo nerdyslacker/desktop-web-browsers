@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `317`** 
+**Total Count: `318`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
