@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `316`** 
+**Total Count: `317`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -55,6 +55,7 @@ A curated collection of the browsers named starting from A.
 | [AVG Secure Browser](https://www.avg.com/en-us/secure-browser#pc) | Chromium | Windows, macOS | Secure browser for online privacy |
 | [Avira Secure Browser](https://www.avira.com/en/avira-secure-browser) | Blink | Windows, Mac | Take back control when you're online. |
 | [AWBfL](https://sources.vsta.org:7100/awbfl/index) | Webkit2 | Linux | Webkit2 browser coded in vala |
+| [AwesomeB](https://awesomeb.app/) | Electron | macOS, Windows (untested), Linux (untested) | Open-source browser with Firefox-style containers: isolated profiles and workspaces in a single window |
 | [Axonium](https://axonium.fr) | WebKit | macOS | Zero telemetry, built-in ad blocker, and an interface designed for productivity |
 | [AXplorer](https://axia.global/axplorer) | Chromium | Windows, macOS, Linux | Use-to-earn, private, fast browser |
 
