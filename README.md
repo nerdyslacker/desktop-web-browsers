@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `318`** 
+**Total Count: `319`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -114,6 +114,7 @@ A collection of browsers named starting from C.
 | [Chromium](https://www.chromium.org/getting-involved/download-chromium/) | V8, Blink | Windows, Linux, macOS, BSD | Open-source browser project |
 | [Chromium-Gost](https://github.com/deemru/Chromium-Gost) | V8, Blink | Windows, Linux, macOS | Open-source with GOST algorithm support |
 | [Citrio Browser](http://citrio.com/) | Chromium | Windows, macOS | Fast, polished browser *(considered as malware)* |
+| [Clearcote](https://clearcotelabs.com/) | Chromium | Windows, Linux, macOS | Open-source Chromium with fingerprint spoofing in the engine, for Playwright and Puppeteer automation |
 | [Click](https://clickbrowser.app/) | WebKit | macOS | The no-frills browser |
 | [Cloak Browser](https://cloakbrowser.dev/) | Chromium | Windows, Linux, macOS | Stealth Chromium that passes every bot detection test |
 | [Cốc Cốc Browser](https://coccoc.com/en) | Blink | macOS, Windows | Full-fledged browser with intuitive search engine |
