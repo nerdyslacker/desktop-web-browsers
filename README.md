@@ -1,6 +1,6 @@
 # Desktop Web Browsers
 
-**Total Count: `320`** 
+**Total Count: `321`** 
 
 An extensive, curated, and almost full list of all Desktop Web Browsers. 
 
@@ -429,6 +429,7 @@ A curated collection of browsers named starting from S.
 | [Samsung Internet](https://browser.samsung.com/beta) | - | Windows | Enjoy easy, fast and secure web surfing |
 | [Sanbrowser](https://www.sanbrowser.com/) | Chromium | Windows, macOS | Dual-core browser |
 | [Sandcat Browser](https://www.syhunt.com/sandcat/) | Edge WebView2/Chromium | Windows | Browser for pen-testers and web developers |
+| [Sanderling](https://sanderlingbrowser.com) | Servo | Windows, macOS, Linux | A quick little browser, built in Rust, with its own JavaScript engine, built-in ad blocking and Chromium extensions (early preview) |
 | [Santa Browser](https://www.santabrowser.com/) | Chromium | Windows, macOS | The Browser That Keeps Giving |
 | [SeaLion](https://github.com/wicknix/SeaLion) | Gecko | macOS | Web browser for Mac OS X and Linux |
 | [SeaMonkey Browser](https://www.seamonkey-project.org/) | Gecko, SpiderMonkey | Windows, macOS, Linux | Free web browser suite |
